@@ -543,6 +543,7 @@ If you want to introduce or know more dataset, you are welcome to submit an issu
 | [RJUA-QA](./resources/RJUA-QA.md)                                                | QA, 213 Cases QA Pair                                            | [Github](https://github.com/alipay/RJU_Ant_QA/)                                | 2023         |
 | [ChineseEEG](./resources/ChineseEEG.md)                                          | Semantic Decoding and Matching, 25 Phases and 115,233 Characters | [Github](https://github.com/ncclabsustech/Chinese_reading_task_eeg_processing) | 2024-03      |
 | [MedConceptsQA](./resources/MedConceptsQA.md)                                    | QA, 800K Medical concepts                                        | [Project Homepage](https://nadavlab.github.io/MedConceptsQA-website)           | 2024-09      |
+| US GLP-1 2027 Coverage & Cash-Pay Pricing Dataset | 89 primary-source US Medicaid, employer, and state-plan 2027 GLP-1 coverage policies with verbatim quotes, plus 50-state cash-pay floors and Zepbound cash vial vs compounded tirzepatide dose pricing (CC BY 4.0) | [Project Homepage](https://glp1prices.co/coverage) / [Zenodo DOI](https://doi.org/10.5281/zenodo.24971995) | 2026-12 |
 
 </details>
 
